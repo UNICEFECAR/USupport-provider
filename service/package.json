@@ -23,7 +23,7 @@
     "yup": "^0.32.11"
   },
   "devDependencies": {
-    "eslint": "^8.23.1",
+    "eslint": "^9.39.1",
     "eslint-config-prettier": "^8.5.0",
     "eslint-plugin-prettier": "^4.2.1",
     "nodemon": "^3.1.14",
@@ -40,6 +40,6 @@
   },
   "overrides": {
     "deepmerge": "4.1.1",
-    "minimatch": "^11.0.1"
+    "minimatch": "^11.0.10"
   }
 }
